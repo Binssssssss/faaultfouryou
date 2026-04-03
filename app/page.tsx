@@ -66,7 +66,7 @@ export default function Portfolio() {
               <div className="text-foreground">
                 <h4 className="text-[10px] font-bold uppercase tracking-[0.3em] mb-6 text-primary/80">Background</h4>
                 <p className="text-muted-foreground text-xl leading-relaxed font-light">
-                  Currently pursuing a degree in Information Technology, I specialize in the intersection of design and functionality. I aim to create digital experiences that are as fast as they are beautiful.
+                  Currently pursuing a degree in Information Technology, I specialize in the intersection of design and functionality.
                 </p>
               </div>
               
